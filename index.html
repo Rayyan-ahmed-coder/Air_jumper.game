@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#101a35" />
+    <meta name="description" content="A bright, fast little sky-hop game. How far can you fly?" />
+    <title>Air Jumper — a little sky-hop game</title>
+  </head>
+  <body>
+    <main class="page-shell">
+      <header class="topbar">
+        <a class="wordmark" href="#" aria-label="Air Jumper home"><span class="brand-mark" aria-hidden="true">✦</span> air<span>jumper</span></a>
+        <button class="sound-button" id="sound-toggle" type="button" aria-pressed="false" aria-label="Turn sound on">
+          <span id="sound-icon" aria-hidden="true">♪</span><span id="sound-label">Sound off</span>
+        </button>
+      </header>
+
+      <section class="game-wrap" aria-label="Air Jumper game">
+        <div class="game-stage" id="game-stage">
+          <canvas id="game-canvas" aria-label="Game screen. Press Space, click, or tap to flap." role="img"></canvas>
+          <div class="hud" aria-hidden="true">
+            <div class="score-pill"><span class="hud-label">SCORE</span><strong id="score">0</strong></div>
+            <div class="best-pill"><span class="best-star">★</span><span>BEST</span><strong id="best">0</strong></div>
+          </div>
+
+          <section class="game-card" id="start-card" aria-labelledby="start-title">
+            <div class="eyebrow"><span class="eyebrow-dot"></span> YOUR NEXT LITTLE ADVENTURE</div>
+            <h1 id="start-title">Ready,<br /><span>set, fly!</span></h1>
+            <p>Find your rhythm and drift through the clouds. Just don’t bump the breeze.</p>
+            <button class="primary-button" id="start-button" type="button">Let’s fly <span aria-hidden="true">↗</span></button>
+            <div class="controls-hint"><span class="keycap">SPACE</span><span>or tap anywhere to flap</span></div>
+          </section>
+
+          <section class="game-card result-card is-hidden" id="result-card" aria-labelledby="result-title" aria-live="polite">
+            <div class="result-medal" id="result-medal" aria-hidden="true">✦</div>
+            <div class="eyebrow">A LOVELY LITTLE FLIGHT</div>
+            <h2 id="result-title">Nice try!</h2>
+            <p id="result-copy">Every flight makes the next one better.</p>
+            <div class="result-score"><span>YOUR SCORE</span><strong id="final-score">0</strong></div>
+            <button class="primary-button" id="restart-button" type="button">One more flight <span aria-hidden="true">↗</span></button>
+            <div class="controls-hint"><span class="keycap">SPACE</span><span>to try again</span></div>
+          </section>
+
+          <div class="flight-hint is-hidden" id="flight-hint" aria-hidden="true"><span class="hint-key">SPACE</span> TAP TO FLAP</div>
+          <div class="stage-footer" aria-hidden="true"><span>TAKE THE SCENIC ROUTE</span><span class="footer-sparkle">✦</span></div>
+        </div>
+      </section>
+      <footer class="page-footer"><span>A tiny game for a little breathing room.</span><span class="footer-dot">●</span><span>Made for the joy of the journey</span></footer>
+    </main>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
